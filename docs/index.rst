@@ -55,9 +55,8 @@ Flask-IIIF has the following dependencies:
 
 * `Flask <https://pypi.python.org/pypi/Flask>`_
 * `blinker <https://pypi.python.org/pypi/blinker>`_
-* `six <https://pypi.python.org/pypi/six>`_
 
-Flask-IIIF requires Python version 2.6, 2.7 or 3.3+
+Flask-IIIF requires Python version 3.11+
 
 
 Quickstart

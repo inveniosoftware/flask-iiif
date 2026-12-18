@@ -1,11 +1,11 @@
-# SPDX-FileCopyrightText: 2017-2024 CERN.
+# SPDX-FileCopyrightText: 2017-2026 CERN.
 # SPDX-License-Identifier: BSD-3-Clause
 
 """Image Redis Cache Tests."""
 
 from __future__ import absolute_import
 
-from six import BytesIO
+from io import BytesIO
 
 from .helpers import IIIFTestCase
 
