@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2014, 2015, 2016, 2017 CERN.
+# SPDX-FileCopyrightText: 2014-2026 CERN.
 # SPDX-FileCopyrightText: 2024-2026 Graz University of Technology.
 # SPDX-License-Identifier: BSD-3-Clause
 
@@ -25,7 +25,6 @@ from __future__ import absolute_import
 from urllib.parse import urljoin as url_join
 
 from flask import current_app
-from six import string_types
 from werkzeug.utils import cached_property, import_string
 
 from . import config
@@ -54,7 +53,7 @@ class IIIF(object):
             could be found in :py:mod:`~flask_iiif.cache.cache`.
         """
         handler = current_app.config["IIIF_CACHE_HANDLER"]
-        if isinstance(handler, string_types):
+        if isinstance(handler, str):
             handler = import_string(handler)
         if callable(handler):
             handler = handler(self.app)

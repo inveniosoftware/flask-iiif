@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2014, 2015, 2016, 2017 CERN.
+# SPDX-FileCopyrightText: 2014-2026 CERN.
 # SPDX-FileCopyrightText: 2020 data-futures.
 # SPDX-FileCopyrightText: 2026 TU Wien.
 # SPDX-License-Identifier: BSD-3-Clause
@@ -9,11 +9,10 @@ import itertools
 import math
 import os
 import re
+from io import BytesIO
 
 from flask import current_app
 from PIL import Image, ImageOps
-from six import BytesIO, string_types
-from werkzeug.utils import import_string
 
 from .errors import (
     IIIFValidatorError,
